@@ -1,0 +1,20 @@
+[
+  {
+    "id": "a_vine_slap",
+    "name": "Vine Slap",
+    "type": "Physical",
+    "power": 12,
+    "cost": 5,
+    "target": "single",
+    "effects": [{"status":"slow","chance":0.25}]
+  },
+  {
+    "id": "a_flame_burst",
+    "name": "Flame Burst",
+    "type": "Fire",
+    "power": 14,
+    "cost": 6,
+    "target": "area",
+    "effects": [{"status":"burn","chance":0.2}]
+  }
+]

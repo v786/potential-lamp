@@ -1,0 +1,16 @@
+# Godot 4 project files
+.godot/
+.import/
+*.import
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor / local data
+*.tmp
+*.log
+
+# Python cache
+__pycache__/
+*.pyc

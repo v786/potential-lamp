@@ -1,0 +1,45 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://src/save_load_test.gd" id="1"]
+
+[node name="SaveLoadTest" type="Node2D"]
+script = ExtResource("1")
+
+[node name="ExplorationParent" type="Node2D" parent="."]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="CanvasLayer"]
+layout_mode = 0
+rect_position = Vector2(16, 16)
+rect_size = Vector2(260, 260)
+rect_min_size = Vector2(260, 260)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Panel"]
+custom_constants/separation = 8
+margin_left = 8.0
+margin_top = 8.0
+margin_right = 8.0
+margin_bottom = 8.0
+
+[node name="Title" type="Label" parent="CanvasLayer/Panel/VBoxContainer"]
+text = "Save/Load Runtime Test"
+
+[node name="SaveButton" type="Button" parent="CanvasLayer/Panel/VBoxContainer"]
+text = "Save Current State"
+
+[node name="LoadButton" type="Button" parent="CanvasLayer/Panel/VBoxContainer"]
+text = "Load Saved State"
+
+[node name="RoundtripButton" type="Button" parent="CanvasLayer/Panel/VBoxContainer"]
+text = "Save + Reload"
+
+[node name="PrintStateButton" type="Button" parent="CanvasLayer/Panel/VBoxContainer"]
+text = "Dump Saved State"
+
+[node name="StatusLabel" type="Label" parent="CanvasLayer/Panel/VBoxContainer"]
+text = "Status: Ready"
+
+[connection signal="pressed" from="CanvasLayer/Panel/VBoxContainer/SaveButton" to="SaveLoadTest" method="_on_SaveButton_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/VBoxContainer/LoadButton" to="SaveLoadTest" method="_on_LoadButton_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/VBoxContainer/RoundtripButton" to="SaveLoadTest" method="_on_RoundtripButton_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/VBoxContainer/PrintStateButton" to="SaveLoadTest" method="_on_PrintStateButton_pressed"]

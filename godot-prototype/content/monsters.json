@@ -1,0 +1,22 @@
+[
+  {
+    "id": "m001",
+    "name": "Bramblepup",
+    "types": ["Earth", "Plant"],
+    "rarity": "Common",
+    "baseStats": {"hp": 40, "atk": 12, "def": 10, "spd": 8},
+    "abilities": ["a_vine_slap"],
+    "behavior": "passive",
+    "affixes": []
+  },
+  {
+    "id": "m002",
+    "name": "Cinderwisp",
+    "types": ["Fire"],
+    "rarity": "Uncommon",
+    "baseStats": {"hp": 30, "atk": 16, "def": 8, "spd": 12},
+    "abilities": ["a_flame_burst"],
+    "behavior": "aggressive",
+    "affixes": ["Frenzied"]
+  }
+]
